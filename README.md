@@ -1,0 +1,1 @@
+SQL query inspecting webhook retry backlog records loaded from tar stream YAML manifests, deduplicating adjacent states into Prometheus metric lines.
